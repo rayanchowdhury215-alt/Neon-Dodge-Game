@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Neon Dodge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>NEON DODGE</h1>
+    <p>Dodge the red enemies. Collect green power orbs.</p>
+
+    <div class="stats">
+      <span>Score: <b id="score">0</b></span>
+      <span>Lives: <b id="lives">3</b></span>
+      <span>Level: <b id="level">1</b></span>
+    </div>
+
+    <canvas id="gameCanvas" width="500" height="500"></canvas>
+
+    <div class="controls">
+      Use Arrow Keys or WASD to move
+    </div>
+
+    <button onclick="restartGame()">Restart Game</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
+
